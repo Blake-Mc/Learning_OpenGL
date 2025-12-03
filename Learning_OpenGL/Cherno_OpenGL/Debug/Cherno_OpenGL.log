@@ -1,0 +1,3 @@
+﻿  Application.cpp
+C:\Dev\OpenGL\Learning_OpenGL\Cherno_OpenGL\src\Application.cpp(45,23): warning C4353: nonstandard extension used: constant 0 as function expression.  Use '__noop' function intrinsic instead
+  Cherno_OpenGL.vcxproj -> C:\Dev\OpenGL\Learning_OpenGL\Debug\Learning_OpenGL.exe
